@@ -54,7 +54,7 @@ Accepted values:
 - RESEARCH.md
 - FIELDWORK.md
 - REFLECTION.md (written by me without AI)
-- Two permitted timestamped photos
+- Two permitted timestamped photos(attached in the FIELDWORK.md)
 - Three-minute screen recording: [add link]
 
 ## AI use
