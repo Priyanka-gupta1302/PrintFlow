@@ -44,9 +44,6 @@ Accepted values:
 - Completed jobs need a positive `actual_minutes`.
 - Pending jobs may leave `actual_minutes` blank.
 
-## Actual output
-[After collecting real data, run the app and paste a genuine screenshot or describe the actual output. Do not invent results.]
-
 ## What it gets wrong
 - Historical timings may not represent a machine fault or unusual interruption.
 - The small dataset may not contain enough examples of every job type.
