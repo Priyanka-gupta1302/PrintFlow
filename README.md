@@ -58,4 +58,4 @@ Accepted values:
 - Three-minute screen recording: https://youtu.be/05u92lEkNxU
 
 ## AI use
-AI-assisted chats used during development are exported in `ai-chats/`. Fieldwork and personal reflection are my own.
+AI-assisted chats used during development are exported in `AI CHAT/`. Fieldwork and personal reflection are my own.
