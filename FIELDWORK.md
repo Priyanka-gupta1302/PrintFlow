@@ -34,7 +34,7 @@ One thing that surprised me during the conversation with Pankaj Gupta was that e
 
 The data was collected by observing printing orders at Pankaj Gupta's photocopy and printing shop with his permission. Each row in the CSV file represents one individual printing job handled by the shop. A job was recorded when a customer placed an order for printing or photocopying.
 
-For every job, details such as the number of pages, number of copies, printing type (Black & White or Colour), binding requirement and job status were recorded. The actual completion time was measured in minutes, from the beginning of the printing work until the job was completed. The observations were recorded on [actual collection date] during [actual observation period].
+For every job, details such as the number of pages, number of copies, printing type (Black & White or Colour), binding requirement and job status were recorded. The actual completion time was measured in minutes, from the beginning of the printing work until the job was completed. The observations were recorded on 29/12/2026 during 2pm - 3pm.
 
 A minimum of 20 genuine printing-job records were collected for testing the tool. If any information was unavailable, it was left blank instead of making an assumption. No customer names, phone numbers or confidential document details were collected. The collected information was then organised in a CSV file named `data.csv` for use in the PrintFlow application.
 
