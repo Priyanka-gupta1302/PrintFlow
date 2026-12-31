@@ -8,8 +8,10 @@
 - Permission for photos/data: Yes 
 
 ## Two timestamped photos
-- Photo 1: [file name, time, what it shows]
-- Photo 2: [file name, time, what it shows]
+- Photo 1: <img width="536" height="358" alt="Screenshot 2026-12-31 161456" src="https://github.com/user-attachments/assets/a8989bff-cbdc-4add-959c-7734197da2b5" />
+
+- Photo 2: <img width="536" height="355" alt="Screenshot 2026-12-31 161511" src="https://github.com/user-attachments/assets/e7411d4d-97c7-4a60-8bfa-8801de9d1c7c" />
+
 
 ## Conversation
 1. Current order management process:
