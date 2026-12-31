@@ -55,7 +55,7 @@ Accepted values:
 - FIELDWORK.md
 - REFLECTION.md (written by me without AI)
 - Two permitted timestamped photos (attached in the FIELDWORK.md)
-- Three-minute screen recording: ["C:\Users\Priyanka Gupta\Downloads\README.md - FIRE AI - Visual Studio Code 2026-12-31 18-03-30_merged.mp4"]
+- Three-minute screen recording: "C:\Users\Priyanka Gupta\Downloads\README.md - FIRE AI - Visual Studio Code 2026-12-31 18-03-30_merged.mp4"
 
 ## AI use
 AI-assisted chats used during development are exported in `ai-chats/`. Fieldwork and personal reflection are my own.
