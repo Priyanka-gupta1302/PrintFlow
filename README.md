@@ -53,9 +53,9 @@ Accepted values:
 ## Evidence
 - RESEARCH.md
 - FIELDWORK.md
-- REFLECTION.md (written by me without AI)
-- Two permitted timestamped photos (attached in the FIELDWORK.md)
-- Three-minute screen recording: https://youtu.be/05u92lEkNxU
+- REFLECTION.md
+- Two timestamped photos in FIELDWORK.md
+- Three-minute screen recording: [Watch PrintFlow](https://youtu.be/05u92lEkNxU)
 
 ## AI use
 AI-assisted chats used during development are exported in `AI CHAT/`. Fieldwork and personal reflection are my own.
