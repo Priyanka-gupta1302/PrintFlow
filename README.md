@@ -25,7 +25,7 @@ Reads `data.csv`, validates basic fields, calculates median historical minutes p
 ```bash
 python -m venv .venv
 # Windows:
-.venv\Scripts\activate
+.\.venv\Scripts\Activate.ps1
 # macOS/Linux:
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -51,9 +51,9 @@ Accepted values:
 - It gives an estimate, not a guaranteed delivery time.
 
 ## Evidence
-- `research.md`
-- `fieldwork.md`
-- `reflection.md` (written by me without AI)
+- RESEARCH.md
+- FIELDWORK.md
+- REFLECTION.md (written by me without AI)
 - Two permitted timestamped photos
 - Three-minute screen recording: [add link]
 
