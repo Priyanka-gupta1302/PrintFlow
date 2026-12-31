@@ -2,7 +2,7 @@
 
 ## Problem in Five Lines
 
-1. During my visit to Pankaj Gupta's printing shop at [actual shop location] on [actual date], I observed that managing different printing orders can become challenging.
+1. During my visit to Pankaj Gupta's printing shop near my home on 29 dec, I observed that managing different printing orders can become challenging.
 2. Each customer has different requirements, including page count, number of copies, colour printing and binding.
 3. These differences make it difficult for the shopkeeper to estimate the completion time of every order accurately.
 4. During busy periods, multiple pending orders can make it harder to manage customer waiting times and communicate expected delivery times.
