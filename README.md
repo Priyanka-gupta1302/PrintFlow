@@ -2,7 +2,7 @@
 
 ## Problem Statement – PrintFlow
 
-A small photocopy and printing shop near my college handles different types of student printing requirements, including black-and-white printing, colour printing and binding.
+A small photocopy and printing shop near my home handles different types of student printing requirements, including black-and-white printing, colour printing and binding.
 
 During busy periods, estimating the completion time of each order can become difficult because different jobs require different amounts of processing time. This can lead to inaccurate waiting-time estimates and difficulty managing customer expectations.
 
